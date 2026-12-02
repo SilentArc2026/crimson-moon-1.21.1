@@ -2,6 +2,7 @@ package crimsonmoon;
 
 import crimsonmoon.datagen.*;
 import crimsonmoon.item.ModInstruments;
+import crimsonmoon.painting.ModPaintings;
 import crimsonmoon.world.ModConfiguredFeatures;
 import crimsonmoon.world.ModPlacedFeatures;
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
@@ -28,5 +29,7 @@ public class CrimsonMoonDataGenerator implements DataGeneratorEntrypoint {
 	public void buildRegistry(RegistryBuilder registryBuilder) {
 		registryBuilder.addRegistry(RegistryKeys.CONFIGURED_FEATURE, ModConfiguredFeatures::bootstrap);
 		registryBuilder.addRegistry(RegistryKeys.PLACED_FEATURE, ModPlacedFeatures::bootstrap);
+		registryBuilder.addRegistry(RegistryKeys.PAINTING_VARIANT, ModPaintings::bootstrap);
+
 	}
 }

@@ -2,7 +2,6 @@ package crimsonmoon;
 
 import com.terraformersmc.terraform.boat.api.client.TerraformBoatClientHelper;
 import crimsonmoon.block.ModBlocks;
-import crimsonmoon.block.entity.ModBlockEntities;
 import crimsonmoon.client.model.BracerModel;
 import crimsonmoon.client.render.BracerFeatureRenderer;
 import crimsonmoon.entity.ModBoats;
@@ -16,12 +15,8 @@ import net.fabricmc.fabric.api.client.rendering.v1.LivingEntityFeatureRendererRe
 import net.minecraft.client.item.ModelPredicateProviderRegistry;
 import net.minecraft.client.render.RenderLayer;
 import net.minecraft.client.render.TexturedRenderLayers;
-import net.minecraft.client.render.block.entity.BlockEntityRendererFactories;
-import net.minecraft.client.render.block.entity.HangingSignBlockEntityRenderer;
-import net.minecraft.client.render.block.entity.SignBlockEntityRenderer;
 import net.minecraft.client.render.entity.PlayerEntityRenderer;
 import net.minecraft.client.render.entity.model.EntityModelLayer;
-import net.minecraft.client.util.ModelIdentifier;
 import net.minecraft.util.Identifier;
 
 public class CrimsonMoonModClient implements ClientModInitializer {
@@ -128,8 +123,6 @@ public class CrimsonMoonModClient implements ClientModInitializer {
         TexturedRenderLayers.SIGN_TYPE_TEXTURES.put(ModWoodTypes.PALM, TexturedRenderLayers.getSignTextureId(ModWoodTypes.PALM));
         TexturedRenderLayers.SIGN_TYPE_TEXTURES.put(ModWoodTypes.WITHERED, TexturedRenderLayers.getSignTextureId(ModWoodTypes.WITHERED));
 
-        BlockEntityRendererFactories.register(ModBlockEntities.MOD_SIGN_BLOCK_ENTITY, SignBlockEntityRenderer::new);
-        BlockEntityRendererFactories.register(ModBlockEntities.MOD_HANGING_SIGN_BLOCK_ENTITY, HangingSignBlockEntityRenderer::new);
 
         TerraformBoatClientHelper.registerModelLayers(ModBoats.ACIDIC_BOAT_ID, false);
         TerraformBoatClientHelper.registerModelLayers(ModBoats.CORRUPTED_BOAT_ID, false);

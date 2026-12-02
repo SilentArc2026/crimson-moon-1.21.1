@@ -61,13 +61,14 @@ public abstract class PigEntityMixin extends AnimalEntity implements CustomSaddl
     }
 
     // Set flag when player equips ACIDIC_SADDLE
-    @Inject(method = "interactMob", at = @At(value = "INVOKE", target = "Lnet/minecraft/item/ItemStack;useOnEntity(Lnet/minecraft/entity/player/PlayerEntity;Lnet/minecraft/entity/LivingEntity;Lnet/minecraft/util/Hand;)Lnet/minecraft/util/ActionResult;"))
+    @Inject(method = "interactMob", at = @At("HEAD"))
     private void onEquipAcidicSaddle(PlayerEntity player, Hand hand, CallbackInfoReturnable<ActionResult> cir) {
         ItemStack stack = player.getStackInHand(hand);
         if (stack.isOf(ModItems.ACIDIC_SADDLE) && !this.isSaddled() && this.isAlive() && !this.isBaby()) {
             this.crimson_moon$setAcidicSaddle(true);
         }
     }
+
 
 
     // Drop ACIDIC_SADDLE instead of Items.SADDLE on death
