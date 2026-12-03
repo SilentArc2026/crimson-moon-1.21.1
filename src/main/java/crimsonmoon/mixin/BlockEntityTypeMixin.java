@@ -21,4 +21,15 @@ public class BlockEntityTypeMixin {
             cir.setReturnValue(true);
         }
     }
+    @Inject(method = "supports", at = @At("HEAD"), cancellable = true)
+    private void crimsonmoon$supportCustomSkulls(BlockState state, CallbackInfoReturnable<Boolean> cir) {
+        if ((Object) this == BlockEntityType.SKULL) {
+            if (state.isOf(ModBlocks.VILLAGER_SACRIFICE_SKULL)
+                    || state.isOf(ModBlocks.VILLAGER_SACRIFICE_WALL_SKULL)
+                    || state.isOf(ModBlocks.HEROBRINES_HEAD)
+                    || state.isOf(ModBlocks.HEROBRINES_WALL_HEAD)) {
+                cir.setReturnValue(true);
+            }
+        }
+    }
 }
