@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "crimson-moon:item/3_crown_of_stars"
+  }
+}

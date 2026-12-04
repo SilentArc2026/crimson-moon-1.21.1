@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "crimson-moon:solarium_ingot"
+  },
+  "base": {
+    "item": "crimson-moon:darksteel_bracers"
+  },
+  "result": {
+    "count": 1,
+    "id": "crimson-moon:solarium_bracers"
+  },
+  "template": {
+    "item": "crimson-moon:solarium_upgrade_smithing_template"
+  }
+}

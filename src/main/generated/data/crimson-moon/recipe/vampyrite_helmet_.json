@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "V": {
+      "item": "crimson-moon:vampyrite_ingot"
+    }
+  },
+  "pattern": [
+    "VVV",
+    "V V"
+  ],
+  "result": {
+    "count": 1,
+    "id": "crimson-moon:vampyrite_helmet"
+  }
+}

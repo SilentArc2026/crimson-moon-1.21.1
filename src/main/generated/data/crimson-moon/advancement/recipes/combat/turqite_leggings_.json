@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_refined_turqite": {
+      "conditions": {
+        "items": [
+          {
+            "items": "crimson-moon:refined_turqite"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "crimson-moon:turqite_leggings_"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_refined_turqite"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "crimson-moon:turqite_leggings_"
+    ]
+  }
+}

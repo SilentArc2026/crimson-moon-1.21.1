@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dolomite": {
+      "conditions": {
+        "items": [
+          {
+            "items": "crimson-moon:dolomite"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "crimson-moon:polished_dolomite_"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dolomite"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "crimson-moon:polished_dolomite_"
+    ]
+  }
+}

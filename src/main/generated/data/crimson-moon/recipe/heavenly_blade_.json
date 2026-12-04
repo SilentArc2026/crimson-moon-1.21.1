@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "crimson-moon:solar_star"
+  },
+  "base": {
+    "item": "crimson-moon:solarium_sword"
+  },
+  "result": {
+    "count": 1,
+    "id": "crimson-moon:heavenly_blade"
+  },
+  "template": {
+    "item": "crimson-moon:heavenly_upgrade_smithing_template"
+  }
+}

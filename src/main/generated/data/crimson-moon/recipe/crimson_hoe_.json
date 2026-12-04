@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "crimson-moon:crimsonite_ingot"
+  },
+  "base": {
+    "item": "crimson-moon:turqite_hoe"
+  },
+  "result": {
+    "count": 1,
+    "id": "crimson-moon:crimson_hoe"
+  },
+  "template": {
+    "item": "crimson-moon:crimsonite_upgrade_smithing_template"
+  }
+}

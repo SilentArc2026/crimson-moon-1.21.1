@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "crimson-moon:black_sandstone"
+  },
+  "result": {
+    "count": 1,
+    "id": "crimson-moon:cut_black_sandstone"
+  }
+}

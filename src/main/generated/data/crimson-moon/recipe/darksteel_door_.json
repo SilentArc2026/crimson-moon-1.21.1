@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "crimson-moon:darksteel_ingot"
+    }
+  },
+  "pattern": [
+    "DD",
+    "DD",
+    "DD"
+  ],
+  "result": {
+    "count": 3,
+    "id": "crimson-moon:darksteel_door"
+  }
+}

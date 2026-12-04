@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "crimson-moon:crimsonite_ingot"
+  },
+  "base": {
+    "item": "crimson-moon:turqite_boots"
+  },
+  "result": {
+    "count": 1,
+    "id": "crimson-moon:crimson_boots"
+  },
+  "template": {
+    "item": "crimson-moon:crimsonite_upgrade_smithing_template"
+  }
+}
