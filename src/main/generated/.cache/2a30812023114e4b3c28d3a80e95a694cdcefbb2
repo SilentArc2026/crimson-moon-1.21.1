@@ -1,9 +1,9 @@
-// 1.21.1	2026-12-03T15:25:47.4083665	Crimson-Moon/Tags for minecraft:block
+// 1.21.1	2026-12-05T16:54:21.1662981	Crimson-Moon/Tags for minecraft:block
 93087c5eacaf0b2001ebd5968b5eb10077c1b836 data\minecraft\tags\block\tall_flowers.json
 bcd7cb4dd614c64fe264c2cd3b1bba26603bafe0 data\crimson-moon\tags\block\charred_logs.json
 394301fb4237b19e712d2e2300ec020750e8a929 data\crimson-moon\tags\block\withered_palm_logs.json
 dcf3f992698c2b342f8c60f58f21c6a9741a1d59 data\minecraft\tags\block\dirt.json
-cd4228509244eba35b19c3f6c5663ae2ebadcaf9 data\minecraft\tags\block\needs_iron_tool.json
+8bd251d48f9ac4f5bc5df4e1c58aaa8940e0c256 data\minecraft\tags\block\needs_iron_tool.json
 6daf67b475efda7c132718294df220826588edf6 data\minecraft\tags\block\mineable\axe.json
 f08e56e3da7301780b2542a8a313b6a30f4fbc52 data\minecraft\tags\block\mineable\hoe.json
 55eac447fccfd59066c52e54cb553e538fddca61 data\minecraft\tags\block\leaves.json
@@ -21,8 +21,8 @@ acc3e5a323531b73b2f5169dade6ff4039719c49 data\minecraft\tags\block\needs_diamond
 2d27acbf8e78807da6cd57fd594a22fea24fcf2f data\minecraft\tags\block\crops.json
 1e46606a1d5bbcea38fc72f15e03b6d962392847 data\crimson-moon\tags\block\corrupted_logs.json
 af455149fed411e37a42a3a6825e0dd6184853e3 data\minecraft\tags\block\fences.json
-34416e99eac8d5202d2998f2bc8fe26baff32cf5 data\minecraft\tags\block\mineable\pickaxe.json
-e4e891df543ba382a1b06dcd6c4641b1385b95f6 data\minecraft\tags\block\needs_stone_tool.json
+493eaa2b0e01e6b508a5b17e2107fec722573850 data\minecraft\tags\block\mineable\pickaxe.json
+00af1421ab8bc33d1b728bd58670f3b4935bfbc4 data\minecraft\tags\block\needs_stone_tool.json
 42b0e838be4e4710b7ddae0b91b884664c9912fc data\minecraft\tags\block\dampens_vibrations.json
 8082002bc84919dde01d6b828bb8f2f563c6d110 data\minecraft\tags\block\pressure_plates.json
 170ef4d55778aa6e1efe614dc0b4709cef779167 data\minecraft\tags\block\sword_efficient.json

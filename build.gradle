@@ -13,12 +13,29 @@ repositories {
 		name = 'TerraformersMC'
 		url = 'https://maven.terraformersmc.com/'
 	}
+	exclusiveContent {
+		forRepository {
+			maven {
+				name = "Modrinth"
+				url = "https://api.modrinth.com/maven"
+			}
+		}
+		// forRepositories(fg.repository) // Uncomment when using ForgeGradle
+		filter {
+			includeGroup "maven.modrinth"
+		}
+	}
 }
 
 fabricApi {
 	configureDataGeneration {
 		client = true
 		modId = "crimson-moon"
+	}
+	configureTests {
+		enableGameTests = false
+		enableClientGameTests = false
+
 	}
 }
 
@@ -31,9 +48,17 @@ dependencies {
 
 
 	// Fabric API. This is technically optional, but you probably want it anyway.
-	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+	modImplementation ("net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}") {
+		exclude group: "net.fabricmc.fabric-api", module: "fabric-gametest-api-v1"}
 	modImplementation "com.terraformersmc.terraform-api:terraform-wood-api-v1:11.0.0-alpha.1"
 	include "com.terraformersmc.terraform-api:terraform-wood-api-v1:11.0.0-alpha.1"
+	modImplementation "maven.modrinth:6xwxDTgf:pdLJZwZ1"
+	modImplementation "maven.modrinth:kkmrDlKT:XNtIBXyQ"
+	modImplementation "maven.modrinth:i6fiqm5y:UBpoaJQa"
+	modImplementation "maven.modrinth:6xwxDTgf:oWVWW4Xg"
+
+	implementation "com.electronwill.night-config:core:3.8.1"
+	implementation "com.electronwill.night-config:toml:3.8.1"
 }
 
 processResources {

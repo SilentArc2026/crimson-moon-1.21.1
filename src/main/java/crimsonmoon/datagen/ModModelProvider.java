@@ -14,12 +14,19 @@ import net.minecraft.data.client.*;
 import net.minecraft.data.family.BlockFamilies;
 import net.minecraft.item.ArmorItem;
 import net.minecraft.item.Item;
+import net.minecraft.registry.Registries;
 import net.minecraft.state.property.Properties;
 import net.minecraft.util.Identifier;
 
 import java.util.Optional;
 
 public class ModModelProvider extends FabricModelProvider {
+
+    public static final Model SPEAR_IN_HAND = new Model(
+            Optional.of(Identifier.ofVanilla("item/spear_in_hand")),
+            Optional.empty(),
+            TextureKey.LAYER0
+    );
 
     private void registerCustomSkullBlockState(BlockStateModelGenerator generator, Block skullBlock) {
         generator.blockStateCollector.accept(
@@ -233,6 +240,51 @@ public class ModModelProvider extends FabricModelProvider {
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DECAYED_DARKSTEEL_ORE);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DEEPSLATE_DARKSTEEL_ORE);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.WITHERED_DARKSTEEL_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.ACIDIC_COAL_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.ACIDIC_COPPER_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.ACIDIC_DIAMOND_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.ACIDIC_EMERALD_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.ACIDIC_GOLD_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.ACIDIC_IRON_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.ACIDIC_LAPIS_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.ACIDIC_REDSTONE_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.ACIDIC_VAMPYRITE_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CORRUPTED_COAL_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CORRUPTED_COPPER_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CORRUPTED_DIAMOND_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CORRUPTED_EMERALD_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CORRUPTED_GOLD_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CORRUPTED_IRON_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CORRUPTED_LAPIS_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CORRUPTED_REDSTONE_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CORRUPTED_VAMPYRITE_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CRIMSON_COAL_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CRIMSON_COPPER_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CRIMSON_DIAMOND_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CRIMSON_EMERALD_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CRIMSON_GOLD_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CRIMSON_IRON_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CRIMSON_LAPIS_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CRIMSON_REDSTONE_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CRIMSON_VAMPYRITE_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DECAYED_COAL_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DECAYED_COPPER_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DECAYED_DIAMOND_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DECAYED_EMERALD_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DECAYED_GOLD_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DECAYED_IRON_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DECAYED_LAPIS_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DECAYED_REDSTONE_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.DECAYED_VAMPYRITE_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.WITHERED_COAL_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.WITHERED_COPPER_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.WITHERED_DIAMOND_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.WITHERED_EMERALD_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.WITHERED_GOLD_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.WITHERED_IRON_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.WITHERED_LAPIS_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.WITHERED_REDSTONE_ORE);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.WITHERED_VAMPYRITE_ORE);
         blockStateModelGenerator.registerSingleton(ModBlocks.CORRUPTED_GRASS_BLOCK, TexturedModel.CUBE_BOTTOM_TOP);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.ACIDIC_DIRT);
         blockStateModelGenerator.registerSingleton(ModBlocks.ACIDIC_GRASS_BLOCK, TexturedModel.CUBE_BOTTOM_TOP);
@@ -1087,6 +1139,27 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerator.register(ModItems.GLOBE, Models.GENERATED);
 
         registerHornModel(itemModelGenerator, ModItems.THE_BEHEMOTHS_HORN);
+
+        registerSpear(itemModelGenerator, ModItems.VAMPYRITE_SPEAR);
+        registerSpear(itemModelGenerator, ModItems.TURQITE_SPEAR);
+        registerSpear(itemModelGenerator, ModItems.CRIMSON_SPEAR);
+        registerSpear(itemModelGenerator, ModItems.DARKSTEEL_PIKE);
+        registerSpear(itemModelGenerator, ModItems.SOLARIUM_SPEAR);
+    }
+
+    private void registerSpear(ItemModelGenerator generator, Item spear) {
+        // 1. Generates standard 2D inventory model: assets/crimson_moon/models/item/<name>.json
+        generator.register(spear, Models.GENERATED);
+
+        // 2. Generates handheld model: assets/crimson_moon/models/item/<name>_in_hand.json
+        Identifier itemId = Registries.ITEM.getId(spear);
+        Identifier inHandModelId = Identifier.of(itemId.getNamespace(), "item/" + itemId.getPath() + "_in_hand");
+
+        SPEAR_IN_HAND.upload(
+                inHandModelId,
+                TextureMap.layer0(inHandModelId),
+                generator.writer
+        );
     }
 
     private void registerHornModel(ItemModelGenerator generator, Item horn) {

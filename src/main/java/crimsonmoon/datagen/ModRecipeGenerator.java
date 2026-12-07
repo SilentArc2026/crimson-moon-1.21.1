@@ -29,8 +29,26 @@ public class ModRecipeGenerator extends FabricRecipeProvider {
         super(output, registriesFuture);
     }
 
+    private void offerSpearRecipe(RecipeExporter exporter, Item output, Item material) {
+        ShapedRecipeJsonBuilder.create(RecipeCategory.COMBAT, output)
+                .pattern("  M")
+                .pattern(" S ")
+                .pattern("S  ")
+                .input('M', material)
+                .input('S', Items.STICK)
+                .criterion(hasItem(material), conditionsFromItem(material))
+                .offerTo(exporter);
+    }
+
     @Override
     public void generate(RecipeExporter exporter) {
+
+            offerSpearRecipe(exporter, ModItems.VAMPYRITE_SPEAR, ModItems.VAMPYRITE_INGOT);
+            offerSpearRecipe(exporter, ModItems.TURQITE_SPEAR, ModItems.REFINED_TURQITE);
+            offerSpearRecipe(exporter, ModItems.CRIMSON_SPEAR, ModItems.Crimsonite_Ingot);
+            offerSpearRecipe(exporter, ModItems.DARKSTEEL_PIKE, ModItems.DARKSTEEL_INGOT);
+            offerSpearRecipe(exporter, ModItems.SOLARIUM_SPEAR, ModItems.SOLARIUM_INGOT);
+
         generateWoodSetRecipes(
                 exporter,
                 ModTags.Items.CORRUPTED_LOGS,

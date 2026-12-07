@@ -28,6 +28,11 @@
     "crimson-moon:cut_black_sandstone_slab",
     "crimson-moon:cut_black_sandstone_stairs",
     "crimson-moon:smooth_black_sandstone_slab",
-    "crimson-moon:smooth_black_sandstone_stairs"
+    "crimson-moon:smooth_black_sandstone_stairs",
+    "crimson-moon:acidic_coal_ore",
+    "crimson-moon:corrupted_coal_ore",
+    "crimson-moon:crimson_coal_ore",
+    "crimson-moon:decayed_coal_ore",
+    "crimson-moon:withered_coal_ore"
   ]
 }

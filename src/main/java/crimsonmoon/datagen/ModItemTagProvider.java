@@ -9,6 +9,8 @@ import net.minecraft.registry.RegistryWrapper;
 import net.minecraft.registry.tag.ItemTags;
 import java.util.concurrent.CompletableFuture;
 
+import static com.blackgear.vanillabackport.core.data.tags.ModItemTags.SPEARS;
+
 public class ModItemTagProvider extends FabricTagProvider.ItemTagProvider {
     public ModItemTagProvider(FabricDataOutput output, CompletableFuture<RegistryWrapper.WrapperLookup> completableFuture) {
         super(output, completableFuture);
@@ -54,7 +56,12 @@ public class ModItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(ModBlocks.PALM_LOG.asItem(), ModBlocks.PALM_WOOD.asItem(), ModBlocks.STRIPPED_PALM_LOG.asItem(), ModBlocks.STRIPPED_PALM_WOOD.asItem());
         getOrCreateTagBuilder(ModTags.Items.WITHERED_PALM_LOGS)
                 .add(ModBlocks.WITHERED_PALM_LOG.asItem(), ModBlocks.WITHERED_PALM_WOOD.asItem(), ModBlocks.STRIPPED_WITHERED_PALM_LOG.asItem(), ModBlocks.STRIPPED_WITHERED_PALM_WOOD.asItem());
-
+        getOrCreateTagBuilder(SPEARS)
+                .add(ModItems.VAMPYRITE_SPEAR)
+                .add(ModItems.TURQITE_SPEAR)
+                .add(ModItems.CRIMSON_SPEAR)
+                .add(ModItems.DARKSTEEL_PIKE)
+                .add(ModItems.SOLARIUM_SPEAR);
 
     }
 

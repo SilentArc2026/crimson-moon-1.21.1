@@ -3,6 +3,21 @@
     "crimson-moon:dolomite",
     "crimson-moon:polished_dolomite",
     "crimson-moon:dolomite_bricks",
-    "crimson-moon:darksteel_bars"
+    "crimson-moon:darksteel_bars",
+    "crimson-moon:corrupted_copper_ore",
+    "crimson-moon:acidic_copper_ore",
+    "crimson-moon:crimson_copper_ore",
+    "crimson-moon:decayed_copper_ore",
+    "crimson-moon:withered_copper_ore",
+    "crimson-moon:acidic_iron_ore",
+    "crimson-moon:corrupted_iron_ore",
+    "crimson-moon:crimson_iron_ore",
+    "crimson-moon:decayed_iron_ore",
+    "crimson-moon:withered_iron_ore",
+    "crimson-moon:acidic_lapis_ore",
+    "crimson-moon:corrupted_lapis_ore",
+    "crimson-moon:crimson_lapis_ore",
+    "crimson-moon:decayed_lapis_ore",
+    "crimson-moon:withered_lapis_ore"
   ]
 }

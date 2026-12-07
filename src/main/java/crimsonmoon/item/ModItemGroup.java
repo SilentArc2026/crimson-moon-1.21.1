@@ -11,6 +11,35 @@ import net.minecraft.text.Text;
 import net.minecraft.util.Identifier;
 
 public class ModItemGroup {
+
+    public static final ItemGroup Crimson_Moon_Boss_Items_And_Blocks = Registry.register(Registries.ITEM_GROUP,
+            Identifier.of(CrimsonMoon.MOD_ID, "crimson_moon_boss_items_and_blocks"),
+            FabricItemGroup.builder().displayName(Text.translatable("itemgroup.crimson_moon_boss_items_and_blocks"))
+                    .icon(() -> new ItemStack(ModItems.CORRUPTED_STAR)).entries((displayContext, entries) -> {
+                        entries.add(ModItems.ROSE);
+                        entries.add(ModItems.WAND);
+                        entries.add(ModItems.CRESCENT_MOON);
+                        entries.add(ModItems.CROWN_OF_STARS);
+                        entries.add(ModItems.SCEPTER);
+                        entries.add(ModItems.PAPAL_CROSS);
+                        entries.add(ModItems.TREE_OF_LIFE);
+                        entries.add(ModItems.STAR_CANOPY);
+                        entries.add(ModItems.SCALES);
+                        entries.add(ModItems.STAR_LANTERN);
+                        entries.add(ModItems.WHEEL_OF_FORTUNE);
+                        entries.add(ModItems.FLORAL_GARLAND);
+                        entries.add(ModItems.HALO);
+                        entries.add(ModItems.VILLAGER_SACRIFICE_SKULL);
+
+                        entries.add(ModItems.HEROBRINES_HEAD);
+                        entries.add(ModItems.PLUME_OF_CRIMSON);
+                        entries.add(ModItems.THE_BEHEMOTHS_HORN);
+                        entries.add(ModItems.CORRUPTED_STAR);
+                        entries.add(ModBlocks.CORRUPTED_REDSTONE_HEART);
+                        entries.add(ModItems.GLOBE);
+
+                    }).build());
+
     public static final ItemGroup Crimson_Moon_Combat = Registry.register(Registries.ITEM_GROUP,
             Identifier.of(CrimsonMoon.MOD_ID, "crimson_moon_combat"),
             FabricItemGroup.builder().displayName(Text.translatable("itemgroup.crimson_moon_combat"))
@@ -61,13 +90,7 @@ public class ModItemGroup {
                     .icon(() -> new ItemStack(ModBlocks.REDSTONE_HEART)).entries((displayContext, entries) -> {
                         entries.add(ModBlocks.SEIZED_REDSTONE_HEART);
                         entries.add(ModBlocks.REDSTONE_HEART);
-                        entries.add(ModBlocks.ACIDIC_DARKSTEEL_ORE);
-                        entries.add(ModBlocks.CORRUPTED_DARKSTEEL_ORE);
-                        entries.add(ModBlocks.CRIMSON_DARKSTEEL_ORE);
-                        entries.add(ModBlocks.DARKSTEEL_ORE);
-                        entries.add(ModBlocks.DECAYED_DARKSTEEL_ORE);
-                        entries.add(ModBlocks.DEEPSLATE_DARKSTEEL_ORE);
-                        entries.add(ModBlocks.WITHERED_DARKSTEEL_ORE);
+
                         entries.add(ModItems.FOOL);
                         entries.add(ModItems.MAGICIAN);
                         entries.add(ModItems.PRIESTESS);
@@ -86,33 +109,6 @@ public class ModItemGroup {
 
                     }).build());
 
-    public static final ItemGroup Crimson_Moon_Boss_Items_And_Blocks = Registry.register(Registries.ITEM_GROUP,
-            Identifier.of(CrimsonMoon.MOD_ID, "crimson_moon_boss_items_and_blocks"),
-            FabricItemGroup.builder().displayName(Text.translatable("itemgroup.crimson_moon_boss_items_and_blocks"))
-                    .icon(() -> new ItemStack(ModItems.CORRUPTED_STAR)).entries((displayContext, entries) -> {
-                        entries.add(ModBlocks.CORRUPTED_REDSTONE_HEART);
-                        entries.add(ModItems.PLUME_OF_CRIMSON);
-                        entries.add(ModItems.CORRUPTED_STAR);
-                        entries.add(ModItems.THE_BEHEMOTHS_HORN);
-                        entries.add(ModItems.ROSE);
-                        entries.add(ModItems.WAND);
-                        entries.add(ModItems.CRESCENT_MOON);
-                        entries.add(ModItems.CROWN_OF_STARS);
-                        entries.add(ModItems.SCEPTER);
-                        entries.add(ModItems.PAPAL_CROSS);
-                        entries.add(ModItems.TREE_OF_LIFE);
-                        entries.add(ModItems.STAR_CANOPY);
-                        entries.add(ModItems.SCALES);
-                        entries.add(ModItems.STAR_LANTERN);
-                        entries.add(ModItems.WHEEL_OF_FORTUNE);
-                        entries.add(ModItems.FLORAL_GARLAND);
-                        entries.add(ModItems.HALO);
-                        entries.add(ModItems.VILLAGER_SACRIFICE_SKULL);
-                        entries.add(ModItems.GLOBE);
-                        entries.add(ModItems.HEROBRINES_HEAD);
-
-                    }).build());
-
     public static final ItemGroup Crimson_Moon_Functional_Blocks = Registry.register(Registries.ITEM_GROUP,
             Identifier.of(CrimsonMoon.MOD_ID, "crimson_moon_functional_blocks"),
             FabricItemGroup.builder().displayName(Text.translatable("itemgroup.crimson_moon_functional_blocks"))
@@ -128,6 +124,7 @@ public class ModItemGroup {
                         entries.add(ModBlocks.ACIDIC_SIGN);
                         entries.add(ModBlocks.ACIDIC_HANGING_SIGN);
                         entries.add(ModBlocks.ACIDIC_TRAPPED_RUG);
+
                         entries.add(ModBlocks.CORRUPTED_SLAB);
                         entries.add(ModBlocks.CORRUPTED_STAIRS);
                         entries.add(ModBlocks.CORRUPTED_BUTTON);
@@ -138,6 +135,7 @@ public class ModItemGroup {
                         entries.add(ModBlocks.CORRUPTED_TRAPDOOR);
                         entries.add(ModBlocks.CORRUPTED_SIGN);
                         entries.add(ModBlocks.CORRUPTED_HANGING_SIGN);
+
                         entries.add(ModBlocks.CHARRED_STAIRS);
                         entries.add(ModBlocks.CHARRED_SLAB);
                         entries.add(ModBlocks.CHARRED_BUTTON);
@@ -148,6 +146,7 @@ public class ModItemGroup {
                         entries.add(ModBlocks.CHARRED_TRAPDOOR);
                         entries.add(ModBlocks.CHARRED_SIGN);
                         entries.add(ModBlocks.CHARRED_HANGING_SIGN);
+
                         entries.add(ModBlocks.PALM_SLAB);
                         entries.add(ModBlocks.PALM_STAIRS);
                         entries.add(ModBlocks.PALM_BUTTON);
@@ -160,6 +159,7 @@ public class ModItemGroup {
                         entries.add(ModBlocks.PALM_HANGING_SIGN);
                         entries.add(ModBlocks.PALM_MOSAIC_SLAB);
                         entries.add(ModBlocks.PALM_MOSAIC_STAIRS);
+
                         entries.add(ModBlocks.WITHERED_PALM_STAIRS);
                         entries.add(ModBlocks.WITHERED_PALM_SLAB);
                         entries.add(ModBlocks.WITHERED_PALM_BUTTON);
@@ -172,6 +172,7 @@ public class ModItemGroup {
                         entries.add(ModBlocks.WITHERED_PALM_HANGING_SIGN);
                         entries.add(ModBlocks.WITHERED_PALM_MOSAIC_SLAB);
                         entries.add(ModBlocks.WITHERED_PALM_MOSAIC_STAIRS);
+
                         entries.add(ModBlocks.CUT_BLACK_SANDSTONE_SLAB);
                         entries.add(ModBlocks.CUT_BLACK_SANDSTONE_STAIRS);
                         entries.add(ModBlocks.SMOOTH_BLACK_SANDSTONE_SLAB);
@@ -179,6 +180,7 @@ public class ModItemGroup {
                         entries.add(ModBlocks.BLACK_SANDSTONE_STAIRS);
                         entries.add(ModBlocks.BLACK_SANDSTONE_SLAB);
                         entries.add(ModBlocks.BLACK_SANDSTONE_WALL);
+
                         entries.add(ModBlocks.DARKSTEEL_DOOR);
                         entries.add(ModBlocks.DARKSTEEL_TRAPDOOR);
                         entries.add(ModBlocks.DARKSTEEL_BARS);
@@ -192,115 +194,169 @@ public class ModItemGroup {
             Identifier.of(CrimsonMoon.MOD_ID, "crimson_moon_nature"),
             FabricItemGroup.builder().displayName(Text.translatable("itemgroup.crimson_moon_nature"))
                     .icon(() -> new ItemStack(ModBlocks.Crimsonite_Block)).entries((displayContext, entries) -> {
-                        entries.add(ModItems.GLOOM_BERRIES);
-                        entries.add(ModItems.ACIDIC_PITCHER_POD);
-                        entries.add(ModItems.CORRUPTED_TORCHFLOWER_SEEDS);
-                        entries.add(ModItems.RAW_ACIDIC_BEEF);
 
-                        entries.add(ModBlocks.GLOOMLIGHT);
-                        entries.add(ModBlocks.Turqite_Bricks);
-                        entries.add(ModBlocks.Turqite_Crystal_Block);
-                        entries.add(ModBlocks.Budding_Crystalized_Turqite_Block);
-                        entries.add(ModBlocks.Crystalized_Turqite_Block);
-                        entries.add(ModBlocks.Smooth_Basalt_Turqite_Ore);
-                        entries.add(ModBlocks.Turqite_Cluster);
-                        entries.add(ModBlocks.SMALL_TURQITE_BUD);
-                        entries.add(ModBlocks.MEDIUM_TURQITE_BUD);
-                        entries.add(ModBlocks.LARGE_TURQITE_BUD);
-                        entries.add(ModBlocks.CORRUPTED_LEAVES);
-                        entries.add(ModBlocks.CORRUPTED_LOG);
-                        entries.add(ModBlocks.CORRUPTED_PLANKS);
-                        entries.add(ModBlocks.CORRUPTED_SAPLING);
-                        entries.add(ModBlocks.CORRUPTED_WOOD);
-                        entries.add(ModBlocks.STRIPPED_CORRUPTED_LOG);
-                        entries.add(ModBlocks.STRIPPED_CORRUPTED_WOOD);
-                        entries.add(ModBlocks.ACIDIC_LEAVES);
-                        entries.add(ModBlocks.ACIDIC_LOG);
-                        entries.add(ModBlocks.ACIDIC_PLANKS);
-                        entries.add(ModBlocks.ACIDIC_SAPLING);
-                        entries.add(ModBlocks.ACIDIC_WOOD);
-                        entries.add(ModBlocks.STRIPPED_ACIDIC_LOG);
-                        entries.add(ModBlocks.STRIPPED_ACIDIC_WOOD);
+                        entries.add(ModItems.RAW_ACIDIC_BEEF);
+                        entries.add(ModBlocks.BLOOD_SCULK_SENSOR);
+                        entries.add(ModBlocks.BLOOD_SCULK_SHRIEKER);
+                        entries.add(ModBlocks.BLOOD_SCULK_CATALYST);
+                        entries.add(ModBlocks.BLOOD_SCULK);
                         entries.add(ModBlocks.DOLOMITE);
-                        entries.add(ModBlocks.DOLOMITE_BRICKS);
                         entries.add(ModBlocks.POLISHED_DOLOMITE);
-                        entries.add(ModBlocks.CORRUPTED_DIRT);
-                        entries.add(ModBlocks.CORRUPTED_GRASS_BLOCK);
+                        entries.add(ModBlocks.DOLOMITE_BRICKS);
                         entries.add(ModBlocks.ACIDIC_DIRT);
                         entries.add(ModBlocks.ACIDIC_GRASS_BLOCK);
-                        entries.add(ModBlocks.CORRUPTED_GRASS);
-                        entries.add(ModBlocks.CORRUPTED_TALL_GRASS);
-                        entries.add(ModBlocks.ACIDIC_TALL_GRASS);
-                        entries.add(ModBlocks.CHARRED_LOG);
-                        entries.add(ModBlocks.CHARRED_PLANKS);
-                        entries.add(ModBlocks.CHARRED_WOOD);
-                        entries.add(ModBlocks.STRIPPED_CHARRED_LOG);
-                        entries.add(ModBlocks.STRIPPED_CHARRED_WOOD);
-                        entries.add(ModBlocks.ACIDIC_GRASS);
-                        entries.add(ModBlocks.CHARRED_WART_BLOCK);
-                        entries.add(ModBlocks.CHARRED_FUNGUS);
-                        entries.add(ModBlocks.ACID_FLOWER);
-                        entries.add(ModBlocks.CORRUPTED_POPPY);
-                        entries.add(ModBlocks.ACIDIC_LILAC);
-                        entries.add(ModBlocks.CORRUPTED_OPEN_EYEBLOSSOM);
-                        entries.add(ModBlocks.CORRUPTED_CLOSED_EYEBLOSSOM);
-                        entries.add(ModBlocks.CORRUPTED_REDSTONE_HEART);
-                        entries.add(ModBlocks.CORRUPTED_WITHER_ROSE);
-                        entries.add(ModBlocks.PALM_LEAVES);
-                        entries.add(ModBlocks.PALM_LOG);
-                        entries.add(ModBlocks.PALM_PLANKS);
-                        entries.add(ModBlocks.PALM_WOOD);
-                        entries.add(ModBlocks.STRIPPED_PALM_LOG);
-                        entries.add(ModBlocks.STRIPPED_PALM_WOOD);
-                        entries.add(ModBlocks.PALM_SAPLING);
-                        entries.add(ModBlocks.WITHERED_PALM_LEAVES);
-                        entries.add(ModBlocks.WITHERED_PALM_LOG);
-                        entries.add(ModBlocks.WITHERED_PALM_PLANKS);
-                        entries.add(ModBlocks.WITHERED_PALM_SAPLING);
-                        entries.add(ModBlocks.WITHERED_PALM_WOOD);
-                        entries.add(ModBlocks.STRIPPED_WITHERED_PALM_LOG);
-                        entries.add(ModBlocks.STRIPPED_WITHERED_PALM_WOOD);
-                        entries.add(ModBlocks.ACIDIC_PITCHER);
-                        entries.add(ModBlocks.CORRUPTED_TORCHFLOWER);
-                        entries.add(ModBlocks.PINK_FLOWER);
-                        entries.add(ModBlocks.CAT_TAILS);
-                        entries.add(ModBlocks.WITHERED_CAT_TAILS);
-                        entries.add(ModBlocks.BUSH);
-                        entries.add(ModBlocks.WILD_BUSH);
-                        entries.add(ModBlocks.WEEDS);
-                        entries.add(ModBlocks.WITHERED_BUSH);
-                        entries.add(ModBlocks.WITHERED_WILD_BUSH);
-                        entries.add(ModBlocks.WITHERED_WEEDS);
-                        entries.add(ModBlocks.FIRE_FLOWER);
-                        entries.add(ModBlocks.WITHERED_LILY_PAD);
-                        entries.add(ModBlocks.CORRUPTED_LILY_PAD);
-                        entries.add(ModBlocks.ACIDIC_MUSHROOM);
-                        entries.add(ModBlocks.BLACKENED_MUSHROOM);
-                        entries.add(ModBlocks.CORRUPTED_MUSHROOM);
-                        entries.add(ModBlocks.ACIDIC_MUSHROOM_BLOCK);
-                        entries.add(ModBlocks.BLACKENED_MUSHROOM_BLOCK);
-                        entries.add(ModBlocks.CORRUPTED_MUSHROOM_BLOCK);
-                        entries.add(ModBlocks.ACIDIC_MUSHROOM_STEM);
-                        entries.add(ModBlocks.CORRUPTED_MUSHROOM_STEM);
+                        entries.add(ModBlocks.CORRUPTED_DIRT);
+                        entries.add(ModBlocks.CORRUPTED_GRASS_BLOCK);
+                        entries.add(ModBlocks.CORRUPTED_MOSS_BLOCK);
                         entries.add(ModBlocks.WET_SAND);
                         entries.add(ModBlocks.WET_RED_SAND);
                         entries.add(ModBlocks.WET_BLACK_SAND);
                         entries.add(ModBlocks.BLACK_SAND);
-                        entries.add(ModBlocks.PALM_MOSAIC);
-                        entries.add(ModBlocks.WITHERED_PALM_MOSAIC);
                         entries.add(ModBlocks.BLACK_SANDSTONE);
                         entries.add(ModBlocks.CUT_BLACK_SANDSTONE);
                         entries.add(ModBlocks.CHISELED_BLACK_SANDSTONE);
                         entries.add(ModBlocks.SMOOTH_BLACK_SANDSTONE);
-                        entries.add(ModBlocks.BLOOD_SCULK);
-                        entries.add(ModBlocks.BLOOD_SCULK_VEIN);
-                        entries.add(ModBlocks.BLOOD_SCULK_CATALYST);
-                        entries.add(ModBlocks.BLOOD_SCULK_SENSOR);
-                        entries.add(ModBlocks.BLOOD_SCULK_SHRIEKER);
+                        entries.add(ModItems.GLOOM_BERRIES);
                         entries.add(ModBlocks.DEAD_BLOOD_BUSH);
-                        entries.add(ModBlocks.CORRUPTED_MOSS_BLOCK);
-                        entries.add(ModBlocks.CRIMSON_CACTUS);
+                        entries.add(ModBlocks.BLOOD_SCULK_VEIN);
+                        entries.add(ModBlocks.PINK_FLOWER);
+                        entries.add(ModBlocks.FIRE_FLOWER);
+                        entries.add(ModBlocks.CAT_TAILS);
+                        entries.add(ModBlocks.WEEDS);
+                        entries.add(ModBlocks.BUSH);
+                        entries.add(ModBlocks.WILD_BUSH);
+                        entries.add(ModBlocks.ACID_FLOWER);
+                        entries.add(ModBlocks.ACIDIC_LILAC);
+                        entries.add(ModItems.ACIDIC_PITCHER_POD);
+                        entries.add(ModBlocks.ACIDIC_PITCHER);
+                        entries.add(ModBlocks.ACIDIC_GRASS);
+                        entries.add(ModBlocks.ACIDIC_TALL_GRASS);
                         entries.add(ModBlocks.CHARRED_LILY_PAD);
+                        entries.add(ModBlocks.CORRUPTED_WITHER_ROSE);
+                        entries.add(ModBlocks.CORRUPTED_POPPY);
+                        entries.add(ModBlocks.CORRUPTED_OPEN_EYEBLOSSOM);
+                        entries.add(ModBlocks.CORRUPTED_CLOSED_EYEBLOSSOM);
+                        entries.add(ModItems.CORRUPTED_TORCHFLOWER_SEEDS);
+                        entries.add(ModBlocks.CORRUPTED_TORCHFLOWER);
+                        entries.add(ModBlocks.CORRUPTED_GRASS);
+                        entries.add(ModBlocks.CORRUPTED_TALL_GRASS);
+                        entries.add(ModBlocks.CORRUPTED_LILY_PAD);
+                        entries.add(ModBlocks.CRIMSON_CACTUS);
+                        entries.add(ModBlocks.WITHERED_CAT_TAILS);
+                        entries.add(ModBlocks.WITHERED_WEEDS);
+                        entries.add(ModBlocks.WITHERED_BUSH);
+                        entries.add(ModBlocks.WITHERED_WILD_BUSH);
+                        entries.add(ModBlocks.WITHERED_LILY_PAD);
+                        entries.add(ModBlocks.ACIDIC_MUSHROOM);
+                        entries.add(ModBlocks.ACIDIC_MUSHROOM_STEM);
+                        entries.add(ModBlocks.ACIDIC_MUSHROOM_BLOCK);
+                        entries.add(ModBlocks.BLACKENED_MUSHROOM);
+                        entries.add(ModBlocks.BLACKENED_MUSHROOM_BLOCK);
+                        entries.add(ModBlocks.CORRUPTED_MUSHROOM);
+                        entries.add(ModBlocks.CORRUPTED_MUSHROOM_STEM);
+                        entries.add(ModBlocks.CORRUPTED_MUSHROOM_BLOCK);
+                        entries.add(ModBlocks.ACIDIC_SAPLING);
+                        entries.add(ModBlocks.ACIDIC_LEAVES);
+                        entries.add(ModBlocks.ACIDIC_LOG);
+                        entries.add(ModBlocks.ACIDIC_WOOD);
+                        entries.add(ModBlocks.STRIPPED_ACIDIC_LOG);
+                        entries.add(ModBlocks.STRIPPED_ACIDIC_WOOD);
+                        entries.add(ModBlocks.ACIDIC_PLANKS);
+                        entries.add(ModBlocks.CHARRED_FUNGUS);
+                        entries.add(ModBlocks.CHARRED_WART_BLOCK);
+                        entries.add(ModBlocks.GLOOMLIGHT);
+                        entries.add(ModBlocks.CHARRED_LOG);
+                        entries.add(ModBlocks.CHARRED_WOOD);
+                        entries.add(ModBlocks.STRIPPED_CHARRED_LOG);
+                        entries.add(ModBlocks.STRIPPED_CHARRED_WOOD);
+                        entries.add(ModBlocks.CHARRED_PLANKS);
+                        entries.add(ModBlocks.CORRUPTED_SAPLING);
+                        entries.add(ModBlocks.CORRUPTED_LEAVES);
+                        entries.add(ModBlocks.CORRUPTED_LOG);
+                        entries.add(ModBlocks.CORRUPTED_WOOD);
+                        entries.add(ModBlocks.STRIPPED_CORRUPTED_LOG);
+                        entries.add(ModBlocks.STRIPPED_CORRUPTED_WOOD);
+                        entries.add(ModBlocks.CORRUPTED_PLANKS);
+                        entries.add(ModBlocks.PALM_SAPLING);
+                        entries.add(ModBlocks.PALM_LEAVES);
+                        entries.add(ModBlocks.PALM_LOG);
+                        entries.add(ModBlocks.PALM_WOOD);
+                        entries.add(ModBlocks.STRIPPED_PALM_LOG);
+                        entries.add(ModBlocks.STRIPPED_PALM_WOOD);
+                        entries.add(ModBlocks.PALM_PLANKS);
+                        entries.add(ModBlocks.PALM_MOSAIC);
+                        entries.add(ModBlocks.WITHERED_PALM_SAPLING);
+                        entries.add(ModBlocks.WITHERED_PALM_LEAVES);
+                        entries.add(ModBlocks.WITHERED_PALM_LOG);
+                        entries.add(ModBlocks.WITHERED_PALM_WOOD);
+                        entries.add(ModBlocks.STRIPPED_WITHERED_PALM_LOG);
+                        entries.add(ModBlocks.STRIPPED_WITHERED_PALM_WOOD);
+                        entries.add(ModBlocks.WITHERED_PALM_PLANKS);
+                        entries.add(ModBlocks.WITHERED_PALM_MOSAIC);
+                        entries.add(ModBlocks.SMALL_TURQITE_BUD);
+                        entries.add(ModBlocks.MEDIUM_TURQITE_BUD);
+                        entries.add(ModBlocks.LARGE_TURQITE_BUD);
+                        entries.add(ModBlocks.Turqite_Cluster);
+                        entries.add(ModBlocks.Smooth_Basalt_Turqite_Ore);
+                        entries.add(ModBlocks.Budding_Crystalized_Turqite_Block);
+                        entries.add(ModBlocks.Crystalized_Turqite_Block);
+                        entries.add(ModBlocks.Turqite_Crystal_Block);
+                        entries.add(ModBlocks.Turqite_Bricks);
+                        entries.add(ModBlocks.Vampyrite_Ore);
+                        entries.add(ModBlocks.ACIDIC_VAMPYRITE_ORE);
+                        entries.add(ModBlocks.CORRUPTED_VAMPYRITE_ORE);
+                        entries.add(ModBlocks.CRIMSON_VAMPYRITE_ORE);
+                        entries.add(ModBlocks.DECAYED_VAMPYRITE_ORE);
+                        entries.add(ModBlocks.Deepslate_Vampyrite_Ore);
+                        entries.add(ModBlocks.WITHERED_VAMPYRITE_ORE);
+                        entries.add(ModBlocks.Raw_Vampyrite_Block);
+                        entries.add(ModBlocks.DARKSTEEL_ORE);
+                        entries.add(ModBlocks.ACIDIC_DARKSTEEL_ORE);
+                        entries.add(ModBlocks.CORRUPTED_DARKSTEEL_ORE);
+                        entries.add(ModBlocks.CRIMSON_DARKSTEEL_ORE);
+                        entries.add(ModBlocks.DECAYED_DARKSTEEL_ORE);
+                        entries.add(ModBlocks.DEEPSLATE_DARKSTEEL_ORE);
+                        entries.add(ModBlocks.WITHERED_DARKSTEEL_ORE);
+                        entries.add(ModBlocks.ACIDIC_COAL_ORE);
+                        entries.add(ModBlocks.CORRUPTED_COAL_ORE);
+                        entries.add(ModBlocks.CRIMSON_COAL_ORE);
+                        entries.add(ModBlocks.DECAYED_COAL_ORE);
+                        entries.add(ModBlocks.WITHERED_COAL_ORE);
+                        entries.add(ModBlocks.ACIDIC_IRON_ORE);
+                        entries.add(ModBlocks.CORRUPTED_IRON_ORE);
+                        entries.add(ModBlocks.CRIMSON_IRON_ORE);
+                        entries.add(ModBlocks.DECAYED_IRON_ORE);
+                        entries.add(ModBlocks.WITHERED_IRON_ORE);
+                        entries.add(ModBlocks.ACIDIC_COPPER_ORE);
+                        entries.add(ModBlocks.CORRUPTED_COPPER_ORE);
+                        entries.add(ModBlocks.CRIMSON_COPPER_ORE);
+                        entries.add(ModBlocks.DECAYED_COPPER_ORE);
+                        entries.add(ModBlocks.WITHERED_COPPER_ORE);
+                        entries.add(ModBlocks.ACIDIC_GOLD_ORE);
+                        entries.add(ModBlocks.CORRUPTED_GOLD_ORE);
+                        entries.add(ModBlocks.CRIMSON_GOLD_ORE);
+                        entries.add(ModBlocks.DECAYED_GOLD_ORE);
+                        entries.add(ModBlocks.WITHERED_GOLD_ORE);
+                        entries.add(ModBlocks.ACIDIC_REDSTONE_ORE);
+                        entries.add(ModBlocks.CORRUPTED_REDSTONE_ORE);
+                        entries.add(ModBlocks.CRIMSON_REDSTONE_ORE);
+                        entries.add(ModBlocks.DECAYED_REDSTONE_ORE);
+                        entries.add(ModBlocks.WITHERED_REDSTONE_ORE);
+                        entries.add(ModBlocks.ACIDIC_EMERALD_ORE);
+                        entries.add(ModBlocks.CORRUPTED_EMERALD_ORE);
+                        entries.add(ModBlocks.CRIMSON_EMERALD_ORE);
+                        entries.add(ModBlocks.DECAYED_EMERALD_ORE);
+                        entries.add(ModBlocks.WITHERED_EMERALD_ORE);
+                        entries.add(ModBlocks.ACIDIC_LAPIS_ORE);
+                        entries.add(ModBlocks.CORRUPTED_LAPIS_ORE);
+                        entries.add(ModBlocks.CRIMSON_LAPIS_ORE);
+                        entries.add(ModBlocks.DECAYED_LAPIS_ORE);
+                        entries.add(ModBlocks.WITHERED_LAPIS_ORE);
+                        entries.add(ModBlocks.ACIDIC_DIAMOND_ORE);
+                        entries.add(ModBlocks.CORRUPTED_DIAMOND_ORE);
+                        entries.add(ModBlocks.CRIMSON_DIAMOND_ORE);
+                        entries.add(ModBlocks.DECAYED_DIAMOND_ORE);
+                        entries.add(ModBlocks.WITHERED_DIAMOND_ORE);
                     }).build());
 
     public static final ItemGroup Crimson_Moon_Resources = Registry.register(Registries.ITEM_GROUP,
@@ -314,9 +370,6 @@ public class ModItemGroup {
 
                         entries.add(ModItems.RAW_VAMPYRITE);
                         entries.add(ModItems.VAMPYRITE_INGOT);
-                        entries.add(ModBlocks.Vampyrite_Ore);
-                        entries.add(ModBlocks.Deepslate_Vampyrite_Ore);
-                        entries.add(ModBlocks.Raw_Vampyrite_Block);
                         entries.add(ModBlocks.Vampyrite_Block);
 
                         entries.add(ModItems.SOLAR_STAR);
@@ -348,26 +401,31 @@ public class ModItemGroup {
                         entries.add(ModItems.VAMPYRITE_PICKAXE);
                         entries.add(ModItems.VAMPYRITE_AXE);
                         entries.add(ModItems.VAMPYRITE_HOE);
+                        entries.add(ModItems.VAMPYRITE_SPEAR);
 
                         entries.add(ModItems.TURQITE_SHOVEL);
                         entries.add(ModItems.TURQITE_PICKAXE);
                         entries.add(ModItems.TURQITE_AXE);
                         entries.add(ModItems.TURQITE_HOE);
+                        entries.add(ModItems.TURQITE_SPEAR);
 
                         entries.add(ModItems.Crimson_Shovel);
                         entries.add(ModItems.Crimson_Pickaxe);
                         entries.add(ModItems.Crimson_Axe);
                         entries.add(ModItems.Crimson_Hoe);
+                        entries.add(ModItems.CRIMSON_SPEAR);
 
                         entries.add(ModItems.DARKSTEEL_SPADE);
                         entries.add(ModItems.DARKSTEEL_PICKAXE);
                         entries.add(ModItems.DARKSTEEL_HATCHET);
                         entries.add(ModItems.DARKSTEEL_TROWEL);
+                        entries.add(ModItems.DARKSTEEL_PIKE);
 
                         entries.add(ModItems.SOLARIUM_SHOVEL);
                         entries.add(ModItems.SOLARIUM_PICKAXE);
                         entries.add(ModItems.SOLARIUM_AXE);
                         entries.add(ModItems.SOLARIUM_HOE);
+                        entries.add(ModItems.SOLARIUM_SPEAR);
 
                         entries.add(ModItems.ACIDIC_BOAT);
                         entries.add(ModItems.ACIDIC_CHEST_BOAT);

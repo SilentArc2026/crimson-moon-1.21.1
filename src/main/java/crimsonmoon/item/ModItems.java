@@ -1,5 +1,6 @@
 package crimsonmoon.item;
 
+import com.blackgear.vanillabackport.common.level.items.spear.SpearItem;
 import com.terraformersmc.terraform.boat.api.item.TerraformBoatItemHelper;
 import crimsonmoon.CrimsonMoon;
 import crimsonmoon.block.ModBlocks;
@@ -164,6 +165,43 @@ public class ModItems {
             new ArmorItem(ModArmorMaterials.DARKSTEEL, ArmorItem.Type.LEGGINGS, new Item.Settings().fireproof()));
     public static final Item DARKSTEEL_BOOTS = registerItem("darksteel_boots",
             new ArmorItem(ModArmorMaterials.DARKSTEEL, ArmorItem.Type.BOOTS, new Item.Settings().fireproof()));
+
+    public static final Item VAMPYRITE_SPEAR = registerItem("vampyrite_spear",
+            new SpearItem(
+                    ModToolMaterial.VAMPYRITE,
+                    1.05F, 1.075F, 0.50F,
+                    2.00F, 7.00F, 5.00F, 4.80F,
+                    8.50F, 4.30F, new Item.Settings()));
+
+    public static final Item TURQITE_SPEAR = registerItem("turqite_spear",
+            new SpearItem(
+                    ModToolMaterial.TURQITE,
+                    1.10F, 1.15F, 0.50F,
+                    1.80F, 6.80F, 4.75F, 4.60F,
+                    8.25F, 4.10F, new Item.Settings()));
+
+    public static final Item CRIMSON_SPEAR = registerItem("crimson_spear",
+            new SpearItem(
+                    ModToolMaterial.CRIMSON,
+                    1.15F, 1.20F, 0.45F,
+                    1.75F, 6.50F, 4.50F, 4.50F,
+                    8.00F, 4.00F, new Item.Settings().fireproof()));
+
+    public static final Item DARKSTEEL_PIKE = registerItem("darksteel_pike",
+            new SpearItem(
+                    ModToolMaterial.DARKSTEEL,
+                    1.15F, 1.25F, 0.45F,
+                    1.60F, 6.20F, 4.25F, 4.30F,
+                    7.75F, 3.80F, new Item.Settings().fireproof()));
+
+    public static final Item SOLARIUM_SPEAR = registerItem("solarium_spear",
+            new SpearItem(
+                    ModToolMaterial.SOLARIUM,
+                    1.20F, 1.30F, 0.40F,
+                    1.50F, 6.00F, 4.00F, 4.10F,
+                    7.50F, 3.60F, new Item.Settings().fireproof()));
+
+
 
 
     public static final Item HEROBRINES_HEAD = registerItem("herobrines_head",

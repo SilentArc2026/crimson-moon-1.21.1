@@ -55,14 +55,14 @@ public class ModBlocks {
             new Block(AbstractBlock.Settings.copy(Blocks.DIAMOND_ORE)));
     public static final Block DARKSTEEL_ORE = registerBlock("darksteel_ore",
             new Block(AbstractBlock.Settings.copy(Blocks.DIAMOND_ORE)));
+    public static final Block Vampyrite_Ore = registerBlock("vampyrite_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.IRON_ORE)));
     public static final Block Raw_Vampyrite_Block = registerBlock("raw_vampyrite_block",
             new Block(AbstractBlock.Settings.copy(Blocks.RAW_IRON_BLOCK)));
     public static final Block Solarium_Block = registerBlock("solarium_block",
             new Block(AbstractBlock.Settings.copy(Blocks.NETHERITE_BLOCK)));
     public static final Block Vampyrite_Block = registerBlock("vampyrite_block",
             new Block(AbstractBlock.Settings.copy(Blocks.DIAMOND_BLOCK)));
-    public static final Block Vampyrite_Ore = registerBlock("vampyrite_ore",
-            new Block(AbstractBlock.Settings.copy(Blocks.IRON_ORE)));
     public static final Block Budding_Crystalized_Turqite_Block = registerBlock("budding_crystalized_turqite_block",
             new BuddingTurqiteBlock(AbstractBlock.Settings.copy(Blocks.BUDDING_AMETHYST).ticksRandomly()));
     public static final Block Crystalized_Turqite_Block = registerBlock("crystalized_turqite_block",
@@ -183,6 +183,97 @@ public class ModBlocks {
             new CustomSandBlock(new ColorCode(0xA95821), AbstractBlock.Settings.copy(Blocks.RED_SAND)));
     public static final Block WET_SAND = registerBlock("wet_sand",
             new CustomSandBlock(new ColorCode(0xD8C398), AbstractBlock.Settings.copy(Blocks.SAND)));
+
+    public static final Block ACIDIC_COAL_ORE = registerBlock("acidic_coal_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.COAL_ORE)));
+    public static final Block ACIDIC_COPPER_ORE = registerBlock("acidic_copper_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.COPPER_ORE)));
+    public static final Block ACIDIC_DIAMOND_ORE = registerBlock("acidic_diamond_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.DIAMOND_ORE)));
+    public static final Block ACIDIC_EMERALD_ORE = registerBlock("acidic_emerald_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.EMERALD_ORE)));
+    public static final Block ACIDIC_GOLD_ORE = registerBlock("acidic_gold_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.GOLD_ORE)));
+    public static final Block ACIDIC_IRON_ORE = registerBlock("acidic_iron_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.IRON_ORE)));
+    public static final Block ACIDIC_LAPIS_ORE = registerBlock("acidic_lapis_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.LAPIS_ORE)));
+    public static final Block ACIDIC_REDSTONE_ORE = registerBlock("acidic_redstone_ore",
+            new RedstoneOreBlock(AbstractBlock.Settings.copy(Blocks.REDSTONE_ORE)));
+    public static final Block ACIDIC_VAMPYRITE_ORE = registerBlock("acidic_vampyrite_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.IRON_ORE)));
+    public static final Block CORRUPTED_COAL_ORE = registerBlock("corrupted_coal_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.COAL_ORE)));
+    public static final Block CORRUPTED_COPPER_ORE = registerBlock("corrupted_copper_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.COPPER_ORE)));
+    public static final Block CORRUPTED_DIAMOND_ORE = registerBlock("corrupted_diamond_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.DIAMOND_ORE)));
+    public static final Block CORRUPTED_EMERALD_ORE = registerBlock("corrupted_emerald_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.EMERALD_ORE)));
+    public static final Block CORRUPTED_GOLD_ORE = registerBlock("corrupted_gold_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.GOLD_ORE)));
+    public static final Block CORRUPTED_IRON_ORE = registerBlock("corrupted_iron_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.IRON_ORE)));
+    public static final Block CORRUPTED_LAPIS_ORE = registerBlock("corrupted_lapis_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.LAPIS_ORE)));
+    public static final Block CORRUPTED_REDSTONE_ORE = registerBlock("corrupted_redstone_ore",
+            new RedstoneOreBlock(AbstractBlock.Settings.copy(Blocks.REDSTONE_ORE)));
+    public static final Block CORRUPTED_VAMPYRITE_ORE = registerBlock("corrupted_vampyrite_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.IRON_ORE)));
+    public static final Block CRIMSON_COAL_ORE = registerBlock("crimson_coal_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.COAL_ORE)));
+    public static final Block CRIMSON_COPPER_ORE = registerBlock("crimson_copper_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.COPPER_ORE)));
+    public static final Block CRIMSON_DIAMOND_ORE = registerBlock("crimson_diamond_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.DIAMOND_ORE)));
+    public static final Block CRIMSON_EMERALD_ORE = registerBlock("crimson_emerald_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.EMERALD_ORE)));
+    public static final Block CRIMSON_GOLD_ORE = registerBlock("crimson_gold_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.GOLD_ORE)));
+    public static final Block CRIMSON_IRON_ORE = registerBlock("crimson_iron_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.IRON_ORE)));
+    public static final Block CRIMSON_LAPIS_ORE = registerBlock("crimson_lapis_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.LAPIS_ORE)));
+    public static final Block CRIMSON_REDSTONE_ORE = registerBlock("crimson_redstone_ore",
+            new RedstoneOreBlock(AbstractBlock.Settings.copy(Blocks.REDSTONE_ORE)));
+    public static final Block CRIMSON_VAMPYRITE_ORE = registerBlock("crimson_vampyrite_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.IRON_ORE)));
+    public static final Block DECAYED_COAL_ORE = registerBlock("decayed_coal_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.COAL_ORE)));
+    public static final Block DECAYED_COPPER_ORE = registerBlock("decayed_copper_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.COPPER_ORE)));
+    public static final Block DECAYED_DIAMOND_ORE = registerBlock("decayed_diamond_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.DIAMOND_ORE)));
+    public static final Block DECAYED_EMERALD_ORE = registerBlock("decayed_emerald_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.EMERALD_ORE)));
+    public static final Block DECAYED_GOLD_ORE = registerBlock("decayed_gold_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.GOLD_ORE)));
+    public static final Block DECAYED_IRON_ORE = registerBlock("decayed_iron_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.IRON_ORE)));
+    public static final Block DECAYED_LAPIS_ORE = registerBlock("decayed_lapis_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.LAPIS_ORE)));
+    public static final Block DECAYED_REDSTONE_ORE = registerBlock("decayed_redstone_ore",
+            new RedstoneOreBlock(AbstractBlock.Settings.copy(Blocks.REDSTONE_ORE)));
+    public static final Block DECAYED_VAMPYRITE_ORE = registerBlock("decayed_vampyrite_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.IRON_ORE)));
+    public static final Block WITHERED_COAL_ORE = registerBlock("withered_coal_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.COAL_ORE)));
+    public static final Block WITHERED_COPPER_ORE = registerBlock("withered_copper_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.COPPER_ORE)));
+    public static final Block WITHERED_DIAMOND_ORE = registerBlock("withered_diamond_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.DIAMOND_ORE)));
+    public static final Block WITHERED_EMERALD_ORE = registerBlock("withered_emerald_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.EMERALD_ORE)));
+    public static final Block WITHERED_GOLD_ORE = registerBlock("withered_gold_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.GOLD_ORE)));
+    public static final Block WITHERED_IRON_ORE = registerBlock("withered_iron_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.IRON_ORE)));
+    public static final Block WITHERED_LAPIS_ORE = registerBlock("withered_lapis_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.LAPIS_ORE)));
+    public static final Block WITHERED_REDSTONE_ORE = registerBlock("withered_redstone_ore",
+            new RedstoneOreBlock(AbstractBlock.Settings.copy(Blocks.REDSTONE_ORE)));
+    public static final Block WITHERED_VAMPYRITE_ORE = registerBlock("withered_vampyrite_ore",
+            new Block(AbstractBlock.Settings.copy(Blocks.IRON_ORE)));
 
     public static final Block VILLAGER_SACRIFICE_SKULL = registerBlockWithoutItem("13_villager_sacrifice_skull",
             new SkullBlock(ModSkullTypes.VILLAGER_SACRIFICE_SKULL, AbstractBlock.Settings.create()

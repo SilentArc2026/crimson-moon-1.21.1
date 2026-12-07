@@ -1,8 +1,9 @@
-// 1.21.1	2026-12-03T15:25:47.3977639	Crimson-Moon/Tags for minecraft:item
+// 1.21.1	2026-12-05T16:54:21.1587029	Crimson-Moon/Tags for minecraft:item
 651d97d179ba535ab30ef264e2d91770f3687a18 data\minecraft\tags\item\wooden_slabs.json
 b6548d269afc49c01471b07d877776842200bfe5 data\minecraft\tags\item\trimmable_armor.json
 c8955fcc7cdf597454a1d55d23a2cac3fe77a44e data\minecraft\tags\item\planks.json
 46d1a1b1ae3c04343598d5c929491e3486f3290b data\crimson-moon\tags\item\acidic_logs.json
+9b6c423a9098fe1a3ccebd655a025dca6883a62b data\minecraft\tags\item\spears.json
 bcd7cb4dd614c64fe264c2cd3b1bba26603bafe0 data\crimson-moon\tags\item\charred_logs.json
 aac6a7e8e1f5b09837c88f1997c6b536fb7b73bd data\minecraft\tags\item\logs_that_burn.json
 42b0e838be4e4710b7ddae0b91b884664c9912fc data\minecraft\tags\item\dampens_vibrations.json
