@@ -88,7 +88,7 @@ public class ModItems {
     public static final Item THE_BEHEMOTHS_HORN = registerItem("the_behemoths_horn",
             new GoatHornItem(new Item.Settings().maxCount(1), ModInstruments.BEHEMOTH_HORNS));
     public static final Item ACIDIC_LEATHER_HORSE_ARMOR = registerItem("acidic_leather_horse_armor",
-            new AnimalArmorItem(ModArmorMaterials.ACIDIC_LEATHER, AnimalArmorItem.Type.EQUESTRIAN, false, new Item.Settings()));
+            new AnimalArmorItem(ModArmorMaterials.ACIDIC_LEATHER, AnimalArmorItem.Type.EQUESTRIAN, false, new Item.Settings().maxCount(1)));
     public static final Item DARKSTEEL_HORSE_ARMOR = registerItem("darksteel_horse_armor",
             new AnimalArmorItem(ModArmorMaterials.DARKSTEEL, AnimalArmorItem.Type.EQUESTRIAN, false, new Item.Settings().maxCount(1)));
     public static final Item ACIDIC_SADDLE = registerItem("acidic_saddle",
@@ -111,14 +111,6 @@ public class ModItems {
             new Item(new Item.Settings().fireproof()));
     public static final Item DIAMOND_ROD = registerItem("diamond_rod",
             new Item(new Item.Settings()));
-    public static final Item CRIMSON_HELMET = registerItem("crimson_helmet",
-            new ArmorItem(ModArmorMaterials.CRIMSON,ArmorItem.Type.HELMET, new Item.Settings().fireproof()));
-    public static final Item CRIMSON_CHESTPLATE = registerItem("crimson_chestplate",
-            new ArmorItem(ModArmorMaterials.CRIMSON,ArmorItem.Type.CHESTPLATE, new Item.Settings().fireproof()));
-    public static final Item CRIMSON_LEGGINGS = registerItem("crimson_leggings",
-            new ArmorItem(ModArmorMaterials.CRIMSON,ArmorItem.Type.LEGGINGS, new Item.Settings().fireproof()));
-    public static final Item CRIMSON_BOOTS = registerItem("crimson_boots",
-            new ArmorItem(ModArmorMaterials.CRIMSON,ArmorItem.Type.BOOTS, new Item.Settings().fireproof()));
     public static final Item RAW_VAMPYRITE = registerItem("raw_vampyrite",
             new Item(new Item.Settings()));
     public static final Item SOLARIUM_INGOT = registerItem("solarium_ingot",
@@ -133,38 +125,71 @@ public class ModItems {
             new Item(new Item.Settings().fireproof()));
     public static final Item TURQITE_CRYSTAL = registerItem("turqite_crystal",
             new Item(new Item.Settings()));
+    public static final Item CRIMSON_HELMET = registerItem("crimson_helmet",
+            new ArmorItem(ModArmorMaterials.CRIMSON, ArmorItem.Type.HELMET,
+                    new Item.Settings().fireproof().maxDamage(ArmorItem.Type.HELMET.getMaxDamage(40))));
+    public static final Item CRIMSON_CHESTPLATE = registerItem("crimson_chestplate",
+            new ArmorItem(ModArmorMaterials.CRIMSON, ArmorItem.Type.CHESTPLATE,
+                    new Item.Settings().fireproof().maxDamage(ArmorItem.Type.CHESTPLATE.getMaxDamage(40))));
+    public static final Item CRIMSON_LEGGINGS = registerItem("crimson_leggings",
+            new ArmorItem(ModArmorMaterials.CRIMSON, ArmorItem.Type.LEGGINGS,
+                    new Item.Settings().fireproof().maxDamage(ArmorItem.Type.LEGGINGS.getMaxDamage(40))));
+    public static final Item CRIMSON_BOOTS = registerItem("crimson_boots",
+            new ArmorItem(ModArmorMaterials.CRIMSON, ArmorItem.Type.BOOTS,
+                    new Item.Settings().fireproof().maxDamage(ArmorItem.Type.BOOTS.getMaxDamage(40))));
+
     public static final Item VAMPYRITE_HELMET = registerItem("vampyrite_helmet",
-            new ArmorItem(ModArmorMaterials.VAMPYRITE, ArmorItem.Type.HELMET, new Item.Settings()));
+            new ArmorItem(ModArmorMaterials.VAMPYRITE, ArmorItem.Type.HELMET,
+                    new Item.Settings().maxDamage(ArmorItem.Type.HELMET.getMaxDamage(35))));
     public static final Item VAMPYRITE_CHESTPLATE = registerItem("vampyrite_chestplate",
-            new ArmorItem(ModArmorMaterials.VAMPYRITE, ArmorItem.Type.CHESTPLATE, new Item.Settings()));
+            new ArmorItem(ModArmorMaterials.VAMPYRITE, ArmorItem.Type.CHESTPLATE,
+                    new Item.Settings().maxDamage(ArmorItem.Type.CHESTPLATE.getMaxDamage(35))));
     public static final Item VAMPYRITE_LEGGINGS = registerItem("vampyrite_leggings",
-            new ArmorItem(ModArmorMaterials.VAMPYRITE, ArmorItem.Type.LEGGINGS, new Item.Settings()));
+            new ArmorItem(ModArmorMaterials.VAMPYRITE, ArmorItem.Type.LEGGINGS,
+                    new Item.Settings().maxDamage(ArmorItem.Type.LEGGINGS.getMaxDamage(35))));
     public static final Item VAMPYRITE_BOOTS = registerItem("vampyrite_boots",
-            new ArmorItem(ModArmorMaterials.VAMPYRITE, ArmorItem.Type.BOOTS, new Item.Settings()));
+            new ArmorItem(ModArmorMaterials.VAMPYRITE, ArmorItem.Type.BOOTS,
+                    new Item.Settings().maxDamage(ArmorItem.Type.BOOTS.getMaxDamage(35))));
+
     public static final Item TURQITE_HELMET = registerItem("turqite_helmet",
-            new ArmorItem(ModArmorMaterials.TURQITE, ArmorItem.Type.HELMET, new Item.Settings()));
+            new ArmorItem(ModArmorMaterials.TURQITE, ArmorItem.Type.HELMET,
+                    new Item.Settings().maxDamage(ArmorItem.Type.HELMET.getMaxDamage(38))));
     public static final Item TURQITE_CHESTPLATE = registerItem("turqite_chestplate",
-            new ArmorItem(ModArmorMaterials.TURQITE, ArmorItem.Type.CHESTPLATE, new Item.Settings()));
+            new ArmorItem(ModArmorMaterials.TURQITE, ArmorItem.Type.CHESTPLATE,
+                    new Item.Settings().maxDamage(ArmorItem.Type.CHESTPLATE.getMaxDamage(38))));
     public static final Item TURQITE_LEGGINGS = registerItem("turqite_leggings",
-            new ArmorItem(ModArmorMaterials.TURQITE, ArmorItem.Type.LEGGINGS, new Item.Settings()));
+            new ArmorItem(ModArmorMaterials.TURQITE, ArmorItem.Type.LEGGINGS,
+                    new Item.Settings().maxDamage(ArmorItem.Type.LEGGINGS.getMaxDamage(38))));
     public static final Item TURQITE_BOOTS = registerItem("turqite_boots",
-            new ArmorItem(ModArmorMaterials.TURQITE, ArmorItem.Type.BOOTS, new Item.Settings()));
+            new ArmorItem(ModArmorMaterials.TURQITE, ArmorItem.Type.BOOTS,
+                    new Item.Settings().maxDamage(ArmorItem.Type.BOOTS.getMaxDamage(38))));
+
     public static final Item SOLARIUM_HELMET = registerItem("solarium_helmet",
-            new ArmorItem(ModArmorMaterials.SOLARIUM, ArmorItem.Type.HELMET, new Item.Settings().fireproof()));
+            new ArmorItem(ModArmorMaterials.SOLARIUM, ArmorItem.Type.HELMET,
+                    new Item.Settings().fireproof().maxDamage(ArmorItem.Type.HELMET.getMaxDamage(60))));
     public static final Item SOLARIUM_CHESTPLATE = registerItem("solarium_chestplate",
-            new ArmorItem(ModArmorMaterials.SOLARIUM, ArmorItem.Type.CHESTPLATE, new Item.Settings().fireproof()));
+            new ArmorItem(ModArmorMaterials.SOLARIUM, ArmorItem.Type.CHESTPLATE,
+                    new Item.Settings().fireproof().maxDamage(ArmorItem.Type.CHESTPLATE.getMaxDamage(60))));
     public static final Item SOLARIUM_LEGGINGS = registerItem("solarium_leggings",
-            new ArmorItem(ModArmorMaterials.SOLARIUM, ArmorItem.Type.LEGGINGS, new Item.Settings().fireproof()));
+            new ArmorItem(ModArmorMaterials.SOLARIUM, ArmorItem.Type.LEGGINGS,
+                    new Item.Settings().fireproof().maxDamage(ArmorItem.Type.LEGGINGS.getMaxDamage(60))));
     public static final Item SOLARIUM_BOOTS = registerItem("solarium_boots",
-            new ArmorItem(ModArmorMaterials.SOLARIUM, ArmorItem.Type.BOOTS, new Item.Settings().fireproof()));
+            new ArmorItem(ModArmorMaterials.SOLARIUM, ArmorItem.Type.BOOTS,
+                    new Item.Settings().fireproof().maxDamage(ArmorItem.Type.BOOTS.getMaxDamage(60))));
+
     public static final Item DARKSTEEL_HELMET = registerItem("darksteel_helmet",
-            new ArmorItem(ModArmorMaterials.DARKSTEEL, ArmorItem.Type.HELMET, new Item.Settings().fireproof()));
+            new ArmorItem(ModArmorMaterials.DARKSTEEL, ArmorItem.Type.HELMET,
+                    new Item.Settings().fireproof().maxDamage(ArmorItem.Type.HELMET.getMaxDamage(50))));
     public static final Item DARKSTEEL_CHESTPLATE = registerItem("darksteel_chestplate",
-            new ArmorItem(ModArmorMaterials.DARKSTEEL, ArmorItem.Type.CHESTPLATE, new Item.Settings().fireproof()));
+            new ArmorItem(ModArmorMaterials.DARKSTEEL, ArmorItem.Type.CHESTPLATE,
+                    new Item.Settings().fireproof().maxDamage(ArmorItem.Type.CHESTPLATE.getMaxDamage(50))));
     public static final Item DARKSTEEL_LEGGINGS = registerItem("darksteel_leggings",
-            new ArmorItem(ModArmorMaterials.DARKSTEEL, ArmorItem.Type.LEGGINGS, new Item.Settings().fireproof()));
+            new ArmorItem(ModArmorMaterials.DARKSTEEL, ArmorItem.Type.LEGGINGS,
+                    new Item.Settings().fireproof().maxDamage(ArmorItem.Type.LEGGINGS.getMaxDamage(50))));
     public static final Item DARKSTEEL_BOOTS = registerItem("darksteel_boots",
-            new ArmorItem(ModArmorMaterials.DARKSTEEL, ArmorItem.Type.BOOTS, new Item.Settings().fireproof()));
+            new ArmorItem(ModArmorMaterials.DARKSTEEL, ArmorItem.Type.BOOTS,
+                    new Item.Settings().fireproof().maxDamage(ArmorItem.Type.BOOTS.getMaxDamage(50))));
+
 
     public static final Item VAMPYRITE_SPEAR = registerItem("vampyrite_spear",
             new SpearItem(
